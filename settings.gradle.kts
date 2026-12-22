@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RadarWay"
+rootProject.name = "RadarWay-Framework"
 include(":app")

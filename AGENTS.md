@@ -1,4 +1,4 @@
-# RadarWay — working conventions
+# RadarWay Framework — working conventions
 
 ## Versioning (user rule, 2026-12-20)
 

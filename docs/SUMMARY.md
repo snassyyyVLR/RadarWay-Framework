@@ -1,4 +1,4 @@
-# RadarWay — prototype summary (run 2, v0.8)
+# RadarWay Framework — prototype summary (run 2, v0.8-hotfix-1)
 
 ## v0.8 additions (from on-road testing)
 

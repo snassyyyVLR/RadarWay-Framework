@@ -1,9 +1,10 @@
-# RadarWay
+# RadarWay Framework
 
 Native Android driving assistant (Kotlin + Jetpack Compose + MapLibre): a navigation and
 speed-camera / hazard alert app built around open data and the SABRE plugin ecosystem
-(WzSabre / SABRE Plus). This repository is the **base app** — the framework the product is built
-on. The reskinned UI fork lives in `snassyyyVLR/RadarWay-Reskin` (private).
+(WzSabre / SABRE Plus). This repository is the **framework** (the pre-redesign base app,
+v0.8-hotfix-1) that RadarWay is built on. The app itself — the reskinned build from here on —
+lives in `snassyyyVLR/RadarWay`.
 
 ## What it does
 
